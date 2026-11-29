@@ -346,8 +346,8 @@ a {
 .intro-text {
     max-width: 610px;
     margin: 22px 0 0;
-    color: var(--muted);
-    font-size: .98rem;
+    color: var(--navy-deep);
+    font-size: 1.125rem;
     line-height: 1.8;
 }
 
@@ -1099,7 +1099,7 @@ a {
     }
 
     .intro-text {
-        font-size: .9rem;
+        font-size: 1rem;
     }
 
     .round-link {
